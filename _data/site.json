@@ -1,0 +1,92 @@
+{
+  "slug": "esm",
+  "nazev": "European Sports Management",
+  "url": "https://webhunter-navrhy.github.io/esm/",
+  "base": "/esm/",
+  "lang": "cs",
+  "popis": "ESM propojuje sportovce, sportovní organizace, firmy, sponzory a investory. Reklama na webu, v podcastech, na vybavení i na akcích od 9 990 Kč ročně.",
+  "navrh": true,
+  "domena": "",
+  "og_image": "nastup.jpg",
+  "logo": "img/logo-hlavicka.webp",
+  "theme_color": "#0b0a08",
+  "typ": "SportsOrganization",
+  "ico": "",
+  "kontakt": {
+    "email": "",
+    "telefon": "",
+    "adresa": {
+      "ulice": "",
+      "psc": "",
+      "mesto": "",
+      "zeme": "CZ"
+    }
+  },
+  "oteviraci_doba": [],
+  "sameas": [],
+  "cenove_rozpeti": "",
+  "formular": {
+    "endpoint": "",
+    "demo": true,
+    "predmet": "Poptávka z webu ESM"
+  },
+  "nav": [
+    {
+      "text": "Úvod",
+      "href": "",
+      "en": "Home"
+    },
+    {
+      "text": "O nás",
+      "href": "o-nas",
+      "en": "About"
+    },
+    {
+      "text": "Sportovci",
+      "href": "sportovci",
+      "en": "Athletes"
+    },
+    {
+      "text": "Organizace",
+      "href": "organizace",
+      "en": "Organisations"
+    },
+    {
+      "text": "Reklama",
+      "href": "reklama",
+      "en": "Advertising"
+    },
+    {
+      "text": "Sponzoring",
+      "href": "sponzoring",
+      "en": "Sponsorship"
+    },
+    {
+      "text": "Investoři",
+      "href": "investori",
+      "en": "Investors"
+    },
+    {
+      "text": "Partneři",
+      "href": "partneri",
+      "en": "Partners"
+    },
+    {
+      "text": "Média a podcasty",
+      "href": "media",
+      "en": "Media"
+    },
+    {
+      "text": "E-shop",
+      "href": "eshop",
+      "en": "Shop"
+    },
+    {
+      "text": "Kontakt",
+      "href": "kontakt",
+      "en": "Contact"
+    }
+  ],
+  "zkratka": "ESM",
+  "claim": "Connecting Sports, Athletes and Business."
+}

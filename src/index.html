@@ -1,0 +1,260 @@
+{% extends "_base.html" %}
+{% from '_makra.html' import sportovec_karta %}
+{% from '_konfigurator.html' import konfigurator %}
+{% from '_formular.html' import formular %}
+{% set titulek = 'European Sports Management – sportovci, reklama a sponzoring na jedné platformě' %}
+{% set popis = 'ESM propojuje sportovce, sportovní organizace, firmy, sponzory a investory. Prezentace sportovců, reklama na webu, sítích, vybavení i akcích.' %}
+{% set cesta = '' %}
+{% set aktivni = '' %}
+{% block obsah %}
+<section class="hero">
+  <div class="hero-foto">{{ img('hero-silueta.jpg', 'Silueta sportovce v protisvětle reflektorů', sizes='(max-width: 900px) 100vw, 62vw', eager=True) }}</div>
+  <div class="hero-hrana" aria-hidden="true"></div>
+  <div class="wrap hero-obsah">
+    <p class="nadpis-maly">European Sports Management</p>
+    <h1><span>Sport.</span><span>Sportovci.</span><span class="zl">Business.</span></h1>
+    <p class="hero-claim">Connecting Sports, Athletes and Business.</p>
+    <p>Propojujeme sportovce, sportovní organizace a podnikatelský svět. Na jednom místě.</p>
+
+    <div class="role">
+      <div class="role-otazka"><strong>Kdo jste?</strong><span class="muted">Ukážeme vám, co pro vás ESM má.</span></div>
+      <div class="role-taby" data-taby role="tablist" aria-label="Kdo jste">
+        <button type="button" role="tab" id="r-sportovec" aria-controls="rp-sportovec" aria-selected="true"><span>Sportovec</span></button>
+        <button type="button" role="tab" id="r-firma" aria-controls="rp-firma" aria-selected="false" tabindex="-1"><span>Firma</span></button>
+        <button type="button" role="tab" id="r-sponzor" aria-controls="rp-sponzor" aria-selected="false" tabindex="-1"><span>Sponzor</span></button>
+        <button type="button" role="tab" id="r-organizace" aria-controls="rp-organizace" aria-selected="false" tabindex="-1"><span>Klub</span></button>
+        <button type="button" role="tab" id="r-investor" aria-controls="rp-investor" aria-selected="false" tabindex="-1"><span>Investor</span></button>
+      </div>
+      <div class="role-panel" id="rp-sportovec" role="tabpanel" aria-labelledby="r-sportovec">
+        <p>Vytvořte si profil, ukažte výsledky a cíle. Firmy a sponzoři vás najdou podle sportu, země a úrovně.</p>
+        <div class="tlacitka"><a class="btn" href="{{ url('registrace') }}?typ=sportovec">Registrace sportovce</a><a class="btn btn--text" href="{{ url('sportovci') }}">Prohlédnout sportovce</a></div>
+      </div>
+      <div class="role-panel" id="rp-firma" role="tabpanel" aria-labelledby="r-firma" hidden>
+        <p>Reklama na webu, sítích sportovců, v&nbsp;podcastech, na vybavení i&nbsp;na akcích. Základ od 9&nbsp;990&nbsp;Kč za rok.</p>
+        <div class="tlacitka"><a class="btn" href="#reklama">Kde bude vaše logo?</a><a class="btn btn--text" href="{{ url('reklama') }}">Ceník a postup</a></div>
+      </div>
+      <div class="role-panel" id="rp-sponzor" role="tabpanel" aria-labelledby="r-sponzor" hidden>
+        <p>Dlouhodobá podpora sportovce, klubu nebo akce. Od produktového partnera po generálního.</p>
+        <div class="tlacitka"><a class="btn" href="{{ url('sponzoring') }}">Staňte se sponzorem</a><a class="btn btn--text" href="{{ url('sportovci') }}">Vybrat sportovce</a></div>
+      </div>
+      <div class="role-panel" id="rp-organizace" role="tabpanel" aria-labelledby="r-organizace" hidden>
+        <p>Klub, promotér nebo liga: profil, vaši sportovci, akce a nabídka reklamních ploch pro partnery.</p>
+        <div class="tlacitka"><a class="btn" href="{{ url('registrace') }}?typ=organizace">Registrace organizace</a><a class="btn btn--text" href="{{ url('organizace') }}">Co organizace získá</a></div>
+      </div>
+      <div class="role-panel" id="rp-investor" role="tabpanel" aria-labelledby="r-investor" hidden>
+        <p>Přístup k&nbsp;vybraným sportovním projektům a&nbsp;příležitostem. Neveřejné údaje jen se souhlasem.</p>
+        <div class="tlacitka"><a class="btn" href="{{ url('investori') }}">Pro investory</a><a class="btn btn--text" href="{{ url('kontakt') }}?typ=investor">Spolupráce s ESM</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-pas">
+    <div class="wrap">
+      <a href="{{ url('sportovci') }}">Prohlédnout sportovce</a>
+      <a href="#reklama">Nakoupit reklamu</a>
+      <a href="{{ url('sponzoring') }}">Staňte se sponzorem</a>
+      <a href="{{ url('kontakt') }}">Spolupráce s ESM</a>
+      <a href="{{ url('registrace') }}">Registrace</a>
+    </div>
+  </div>
+</section>
+
+<section class="sekce" id="o-esm">
+  <div class="wrap predstaveni">
+    <div class="texty odhal">
+      <p class="nadpis-maly">Co je ESM</p>
+      <h2 class="h2">Jedno místo pro sport, marketing a obchod</h2>
+      <p>EUROPEAN SPORTS MANAGEMENT vytváří moderní platformu, která propojuje sportovce, sportovní organizace, sponzory, investory a&nbsp;firmy z&nbsp;celé Evropy.</p>
+      <p>Pomáháme sportovcům získávat podporu, firmám nabízíme zajímavé reklamní a&nbsp;marketingové příležitosti a&nbsp;sportovním organizacím pomáháme budovat nové obchodní vztahy.</p>
+      <p>Naším cílem je vytvářet dlouhodobé spolupráce, které přinášejí hodnotu sportovcům, partnerům i&nbsp;celé sportovní komunitě.</p>
+      <ul class="kdo" role="list">
+        <li><b>Sportovci</b><span>se prezentují a&nbsp;získávají podporu</span></li>
+        <li><b>Organizace</b><span>vytvářejí profily a&nbsp;nabízejí spolupráci</span></li>
+        <li><b>Firmy</b><span>nakupují reklamní prostor</span></li>
+        <li><b>Sponzoři</b><span>podporují sportovce, kluby a&nbsp;akce</span></li>
+        <li><b>Investoři</b><span>hledají nové příležitosti</span></li>
+        <li><b>Partneři</b><span>nabízejí služby a&nbsp;produkty</span></li>
+        <li><b>ESM</b><span>spravuje kampaně a&nbsp;dohlíží na spolupráce</span></li>
+      </ul>
+      <a class="btn btn--text" href="{{ url('o-nas') }}">Více o&nbsp;ESM</a>
+    </div>
+    <div class="mapa odhal">
+      <div class="mapa-stitek" hidden></div>
+      {% include '_mapa.svg' %}
+      <div class="mapa-legenda">
+        <span><i class="cz"></i>Česko – start platformy</span>
+        <span><i></i>Další země – připravujeme</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--plocha" id="sporty">
+  <div class="wrap">
+    <div class="sekce-hlava sekce-hlava--split">
+      <div><p class="nadpis-maly">Sportovci podle sportu</p><h2>Od klece po atletickou dráhu</h2></div>
+      <p class="muted">Kliknutím otevřete seznam sportovců vybraného sportu. Hledat jde i&nbsp;podle země a&nbsp;úrovně.</p>
+    </div>
+    <div class="sporty">
+      {% for s in data.sporty %}
+      <a class="sport odhal" href="{{ url('sportovci') }}?sport={{ s.id }}">
+        {{ img(s.foto, s.alt, sizes='(max-width: 720px) 100vw, 33vw') }}
+        <div class="sport-text"><h3>{{ s.nazev }}</h3><p>{{ s.text }}</p></div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce" id="sportovci">
+  <div class="wrap">
+    <div class="sekce-hlava sekce-hlava--split">
+      <div><p class="nadpis-maly">Databáze sportovců</p><h2>Sportovci, kteří hledají partnery</h2></div>
+      <div class="tlacitka"><a class="btn btn--obrys" href="{{ url('sportovci') }}">Všichni sportovci</a></div>
+    </div>
+    <div class="sportovci">
+      {% for s in data.sportovci[:4] %}{{ sportovec_karta(s, loop.index) }}{% endfor %}
+    </div>
+    <p class="pozn-navrh" style="margin-top:2rem">Profily v&nbsp;návrhu jsou ukázkové. Jména, výsledky a&nbsp;fotky skutečných sportovců doplníme po jejich souhlasu.</p>
+  </div>
+</section>
+
+<section class="sekce sekce--plocha" id="reklama">
+  <div class="wrap">
+    <div class="sekce-hlava sekce-hlava--split">
+      <div><p class="nadpis-maly">Reklama</p><h2>Kde bude vaše logo?</h2></div>
+      <p class="muted">Vyberte kategorii a&nbsp;klikněte přímo na místo. Každé umístění má svou cenu podle velikosti, viditelnosti, délky kampaně a&nbsp;dosahu.</p>
+    </div>
+    {{ konfigurator('konfigurator') }}
+  </div>
+</section>
+
+<section class="sekce" id="sponzoring">
+  <div class="wrap">
+    <div class="sekce-hlava">
+      <p class="nadpis-maly">Sponzoring</p>
+      <h2>Reklama je místo. Sponzoring je vztah.</h2>
+    </div>
+    <div class="srovnani odhal">
+      <div>
+        <p class="uzke muted">Reklama</p>
+        <h3>Konkrétní prostor</h3>
+        <p>Kupujete přesně dané místo – banner, logo na trenýrkách, zmínku v&nbsp;podcastu – na danou dobu a&nbsp;za danou cenu.</p>
+      </div>
+      <div class="proti" aria-hidden="true">vs</div>
+      <div class="zvyr">
+        <p class="uzke zlata">Sponzoring</p>
+        <h3>Dlouhodobá podpora</h3>
+        <p>Podporujete sportovce, klub nebo akci dlouhodobě. Viditelnost, společný obsah, akce a&nbsp;vztah, který roste se sportovcem.</p>
+      </div>
+    </div>
+    <div class="urovne" style="margin-top:2.5rem">
+      {% for u in data.sponzoring %}
+      <div class="uroven odhal">
+        <h3>{{ u.nazev }}</h3>
+        <p>{{ u.text }}</p>
+        <ul role="list">{% for r in u.rozsah %}<li>{{ r }}</li>{% endfor %}</ul>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="tlacitka" style="margin-top:2rem"><a class="btn" href="{{ url('sponzoring') }}">Staňte se sponzorem</a><span class="muted">Každá spolupráce má vlastní podmínky.</span></div>
+  </div>
+</section>
+
+<section class="sekce sekce--plocha" id="investori">
+  <div class="wrap investori">
+    <div class="foto-sikma odhal">{{ img('investor.jpg', 'Podnikatel s hodinkami v zamyšlení', sizes='(max-width: 900px) 100vw, 42vw') }}</div>
+    <div class="blok odhal">
+      <p class="nadpis-maly">Investoři</p>
+      <h2 class="h2">Nové příležitosti ve sportu</h2>
+      <p>ESM vytváří nové obchodní a&nbsp;sportovní příležitosti. Investoři se mohou zaregistrovat a&nbsp;získat přístup k&nbsp;vybraným projektům.</p>
+      <ul class="prilez" role="list">
+        <li>Podpora sportovců</li><li>Podpora organizací</li><li>Sponzoring</li><li>Sportovní projekty</li><li>Obchodní spolupráce</li>
+      </ul>
+      <div class="tlacitka"><a class="btn" href="{{ url('investori') }}">Pro investory</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sekce" id="organizace">
+  <div class="wrap">
+    <div class="sekce-hlava sekce-hlava--split">
+      <div><p class="nadpis-maly">Sportovní organizace</p><h2>Kluby, promotéři a ligy</h2></div>
+      <p class="muted">Organizace má vlastní profil, přidává své sportovce a&nbsp;nabízí partnerům reklamní plochy i&nbsp;sponzoring.</p>
+    </div>
+    <ul class="org-kat" role="list">
+      <li class="odhal"><strong>MMA</strong><span>organizace a turnaje</span></li>
+      <li class="odhal"><strong>Box</strong><span>kluby a galavečery</span></li>
+      <li class="odhal"><strong>Fotbal</strong><span>kluby a akademie</span></li>
+      <li class="odhal"><strong>Hokej</strong><span>kluby a mládež</span></li>
+      <li class="odhal"><strong>Atletika</strong><span>oddíly a mítinky</span></li>
+      <li class="odhal"><strong>Další sporty</strong><span>kluby, ligy, akce</span></li>
+    </ul>
+    <div class="tlacitka" style="margin-top:2rem"><a class="btn btn--obrys" href="{{ url('organizace') }}">Pro organizace</a><a class="btn btn--text" href="{{ url('registrace') }}?typ=organizace">Registrovat organizaci</a></div>
+  </div>
+</section>
+
+<section class="sekce sekce--plocha" id="partneri">
+  <div class="wrap">
+    <div class="sekce-hlava sekce-hlava--split">
+      <div><p class="nadpis-maly">Partneři</p><h2>Místo pro vaši značku</h2></div>
+      <p class="muted">Partneři ESM mají vlastní prezentaci, logo a&nbsp;kontakty. Hledáme je v&nbsp;těchto oborech.</p>
+    </div>
+    <div class="partneri">
+      {% for p in data.partneri %}
+      <a class="partner-misto odhal" href="{{ url('kontakt') }}?typ=partner"><span class="uzke">{{ p.en }}</span><strong>{{ p.nazev }}</strong><span class="volne">Volné místo pro partnera →</span></a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce" id="media">
+  <div class="wrap">
+    <div class="sekce-hlava sekce-hlava--split">
+      <div><p class="nadpis-maly">Média a podcasty</p><h2>Příběhy, rozhovory, zápasy</h2></div>
+      <div class="tlacitka"><a class="btn btn--obrys" href="{{ url('media') }}">Všechna média</a></div>
+    </div>
+    <div class="media">
+      {% for m in data.media.polozky[:3] %}
+      <a class="media-karta odhal" href="{{ url('media') }}">
+        <div class="foto-ram">{{ img(m.foto, m.alt, sizes='(max-width: 720px) 100vw, 40vw') }}</div>
+        <span class="uzke muted">{{ m.typ }}</span>
+        <h3>{{ m.nazev }}</h3>
+        <p>{{ m.text }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekce sekce--plocha" id="kontakt">
+  <div class="wrap kontakt-grid">
+    <div>
+      <div class="sekce-hlava" style="margin-bottom:1.6rem">
+        <p class="nadpis-maly">Spolupráce s ESM</p>
+        <h2>S čím vám pomůžeme?</h2>
+      </div>
+      <div class="duvody" data-vyber="#kontakt-uvod">
+        {% for d in data.kontakt %}
+        <button type="button" class="duvod" data-hodnota="{{ d.id }}" data-nazev="{{ d.nazev }}" data-info="{{ d.text }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"><strong>{{ d.nazev }}</strong><span>{{ d.text }}</span></button>
+        {% endfor %}
+      </div>
+      {{ formular('kontakt-uvod', tlacitko='Odeslat zprávu', info=' ') }}
+    </div>
+    <dl class="kontakt-boky">
+      <div><dt>Firma</dt><dd>{{ site.nazev }}</dd></div>
+      <div><dt>E-mail a telefon</dt><dd class="muted">Doplníme</dd></div>
+      <div><dt>Kde působíme</dt><dd>Česko jako start, dál Evropa</dd></div>
+      <div><dt>Jak to funguje</dt><dd>Každou zprávu předáme správné osobě v&nbsp;ESM podle tématu.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="vyzva">
+  <div class="vyzva-foto">{{ img('arena.jpg', '', sizes='100vw') }}</div>
+  <div class="wrap">
+    <p class="nadpis-maly">Začněte ještě dnes</p>
+    <h2 class="h2">Sport, marketing a obchod na jedné platformě</h2>
+    <div class="tlacitka"><a class="btn" href="{{ url('registrace') }}">Registrace</a><a class="btn btn--obrys" href="{{ url('reklama') }}">Nakoupit reklamu</a></div>
+  </div>
+</section>
+{% endblock %}

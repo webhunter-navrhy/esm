@@ -1,0 +1,43 @@
+{
+ "slug": "esm",
+ "zdroj_url": null,
+ "firma": "European Sports Management (ESM)",
+ "obor": ["sportovní management", "reklamní a marketingová platforma", "sponzoring", "investice do sportu"],
+ "mesto": "",
+ "ico": "",
+ "ares": null,
+ "kontakty": {"zdroj": "WhatsApp – Martin (přes Dana), 4. 12. 2026"},
+ "cilova_skupina": "sportovci, sportovní organizace a kluby, firmy kupující reklamu, sponzoři, investoři, obchodní partneři",
+ "ton": "prémiový, sebevědomý, mezinárodní; CZ + EN",
+ "logo": "static/img/logo-esm.png (zlaté ESM s orbitou a siluetou Evropy, rastr s průhledností z podkladů)",
+ "barvy": {"cerna": "#0b0a08", "zlata": "#c9a24a", "zlata_svetla": "#ecd08a", "zdroj": "logo + zadání: prémiový černo-zlatý vzhled"},
+ "pismo": "Archivo (náš výběr k širokému kurzívnímu logu)",
+ "claimy": ["Connecting Sports, Athletes and Business.", "Propojujeme sportovce, sportovní organizace a podnikatelský svět.", "One platform. All sports. All Europe. (mockupy)"],
+ "fotky": [{"soubor": "foto/*.jpg", "zdroj": "Unsplash (ilustrační, viz foto/zdroje.txt)", "pozn": "klient reálné fotky nedodal, mockupy jsou AI koláže"}],
+ "fakta": [
+  {"fakt": "Struktura menu (11 položek) + Přihlášení, Registrace, CZ/EN", "zdroj": "zadání bod 2"},
+  {"fakt": "Základní reklamní nabídka od 9 990 Kč / rok", "zdroj": "zadání 7.1 a 20"},
+  {"fakt": "Druhy reklamy A–E: web, sociální sítě, podcasty, sportovní vybavení, akce", "zdroj": "zadání 7.2"},
+  {"fakt": "Faktory ceny reklamy (8)", "zdroj": "zadání 7.3"},
+  {"fakt": "Postup nákupu reklamy v 11 krocích", "zdroj": "zadání 7.4"},
+  {"fakt": "Sponzorské úrovně: generální, hlavní, oficiální, osobní, produktový partner", "zdroj": "zadání 8"},
+  {"fakt": "Sportovní kategorie MMA, box, kickbox, Muay Thai, fotbal, hokej, atletika, fitness, další", "zdroj": "zadání 5"},
+  {"fakt": "Povinný pravidelný REPORT sportovce (10 otázek)", "zdroj": "zadání 5D"},
+  {"fakt": "Kategorie partnerů (9), médií (8), e-shopu (9), důvodů kontaktu (8), 4 typy registrace", "zdroj": "zadání 10–14"},
+  {"fakt": "Fáze vývoje 1–5", "zdroj": "zadání 19"},
+  {"fakt": "Ilustrační ceny balíčků a položek (Bronze 50 000 / Silver 120 000 / Gold 300 000 Kč…) a e-shopu", "zdroj": "mockupy klienta (12.jpg, 14.jpg), na webu označeno „ilustrační“"}
+ ],
+ "chybi": [
+  "skuteční sportovci: jména, fotky, údaje, výsledky, sociální sítě (zatím ukázkové profily)",
+  "IČO, sídlo a fakturační údaje ESM",
+  "kontaktní e-mail, telefon (pokud ho chcete zveřejnit), sociální sítě",
+  "přesný rozsah základní reklamy za 9 990 Kč / rok a skutečné ceny ostatních pozic (zatím ilustrační z vašich mockupů)",
+  "loga partnerů, sponzorů a organizací",
+  "O nás: kdo za ESM stojí (jména, portréty), příběh vzniku",
+  "obsah médií: názvy podcastů, první díly, videa",
+  "e-shop: skutečné produkty, fotky, ceny, velikosti",
+  "vlastní fotky (sportovci, akce, tým) – teď ilustrační fotobanka",
+  "logo ve vektoru (SVG/AI/PDF)",
+  "anglické texty ke kontrole (EN úvod je náš překlad)"
+ ]
+}
