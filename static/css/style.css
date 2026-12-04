@@ -173,6 +173,9 @@ h3 { font-size: var(--step-1); font-weight: 600; line-height: 1.25; }
 }
 @media (max-width: 640px) {
   .lista-horni .claim { display: none; }
+  .lista-horni nav a { min-height: 40px; display: inline-flex; align-items: center; }
+  .lista-horni .jazyk { gap: .3rem; }
+  .lista-horni .jazyk a { min-width: 40px; min-height: 40px; justify-content: center; }
   .lista-horni .wrap { justify-content: flex-end; }
   .logo img { height: 2.8rem; }
   .lista-hlavni .wrap { min-height: 4rem; }
